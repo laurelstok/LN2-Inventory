@@ -25,7 +25,7 @@ Requires [Node.js](https://nodejs.org) 18 or later.
     npm install
     npm run dev
 
-Then open the local URL shown in the terminal (usually http://localhost:5173).
+**Live demo:** https://elnln2project.netlify.app/
 
 ## Scripts
 
